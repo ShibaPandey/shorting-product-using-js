@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AffordZone</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h2>Product filter at ArrordZone</h2>
+        <div class="toolbar">
+          <label for="small">Sort:</label>
+          <select id="sortSelect" class="small">
+            <option value="default">Default</option>
+            <option value="price-asc">Price: Low - High</option>
+            <option value="price-desc">Price: High - Low</option>
+            <option value="name-asc">Name: A - Z</option>
+          </select>
+        </div>
+      </header>
+      <div class="controls">
+        <select id="catageorySelect">
+          <option value="automobile">Automobile</option>
+          <option value="hardware">Hardware</option>
+          <option value="clothing">Clothing</option>
+          <option value="electronic">Electronic</option>
+          <option value="homeapplince">Homeapplince</option>
+        </select>
+        <input id="searchInput" placeholder="search product name or brand" />
+        <input
+          type="number"
+          id="minPrice"
+          placeholder="Min price"
+          style="width: 100px"
+        />
+        <input
+          type="number"
+          id="maxPrice"
+          placeholder="Max price"
+          style="width: 100px"
+        />
+        <select id="stockSelect">
+          <option value="any">Any Stock</option>
+          <option value="in">In Stock</option>
+          <option value="out">Out of Stock</option>
+        </select>
+        <button id="applyBtn">Apply Filter</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+      <div
+        id="summary"
+        style="
+          margin-top: 2rem;
+          margin-bottom: 2rem;
+          font-size: 14px;
+          color: rgb(51, 46, 46);
+        "
+      ></div>
+      <div class="products" id="productGrid"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
